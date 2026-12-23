@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Family Party Photo Wall</title>
+  <link rel="stylesheet" href="/css/upload.css" />
+</head>
+<body>
+  <div class="card">
+    <h1 id="partyTitle">🎉 Family Party Jumbotron</h1>
+    <p class="subtitle">Snap or pick a photo to pop up on the TV!</p>
+
+    <label class="picker" id="pickerBox">
+      <input type="file" id="photoInput" accept="image/*" />
+      <span class="picker-icon" id="pickerIcon">📸</span>
+      <span class="picker-text" id="pickerText">
+        <strong>Tap to choose a photo</strong><br />or take a new one
+      </span>
+      <img id="preview" alt="Selected photo preview" />
+      <span class="change-hint" id="changeHint">Tap image to pick a different photo</span>
+    </label>
+
+    <input
+      type="text"
+      id="captionInput"
+      class="caption-input"
+      placeholder="Add a fun caption (optional)"
+      maxlength="120"
+    />
+
+    <button id="uploadBtn" class="btn" disabled>Send to TV ✨</button>
+    <div id="status" class="status"></div>
+  </div>
+
+  <script src="/js/config.js"></script>
+  <script src="/js/upload.js"></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Party Jumbotron Display</title>
+  <link rel="stylesheet" href="/css/tv.css" />
+  <script src="https://unpkg.com/pocketbase@0.21.5/dist/pocketbase.umd.js"></script>
+</head>
+<body>
+  <div class="glow"></div>
+
+  <header class="header">
+    <div class="title" id="partyTitle">🎉 Mattathiparambil Christmas Party!!!</div>
+    <div class="counter" id="photoCounter">0 photos</div>
+  </header>
+
+  <main class="stage" id="stage">
+    <div class="empty-state" id="emptyState">
+      <h2>Waiting for the first photo...</h2>
+      <p>Scan the QR code in the corner to jump on the big screen!</p>
+    </div>
+  </main>
+
+  <aside class="qr-card">
+    <img id="qrImg" alt="Scan to upload photo" />
+    <div class="qr-label">Scan to Upload!</div>
+  </aside>
+
+  <script src="/js/config.js"></script>
+  <script src="/js/tv.js"></script>
+</body>
+</html>
